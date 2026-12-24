@@ -14,21 +14,52 @@
 ```bash
 AIFFEL_quest_rs
 ├── MainQuest
-│   ├── MainQuest_01_주제
+│   ├── MainQuest_01_Exploration
 │   │   └── README.md
-│   ├── ...
-│   └── MainQuest_05_주제
+│   ├── MainQuest_02_DLthon
+│   │   └── README.md
+│   ├── MainQuest_03_DeepDive
+│   │   └── README.md
+│   ├── MainQuest_04_Pre365
+│   │   └── README.md
+│   └── MainQuest_05_365Challenge
 │       └── README.md
 ├── Exploration
-│   ├── Exploration_01_주제
+│   ├── Exploration_01_인물사진
 │   │   └── README.md
-│   ├── ...
-│   └── Exploration_05_주제
+│   ├── Exploration_02_ResNet
+│   │   └── README.md
+│   ├── Exploration_03_Augmentation
+│   │   └── README.md
+│   ├── Exploration_04_워드임베딩
+│   │   └── README.md
+│   ├── Exploration_05_감성분석
+│   │   └── README.md
+│   ├── Exploration_06_토크나이저
+│   │   └── README.md
+│   ├── Exploration_07_유방암
+│   │   └── README.md
+│   └── Exploration_08_주제
 │       └── README.md
 └── DeepDive
-    ├── DeepDive_01_주제
+    ├── DeepDive_01_CAM
     │   └── README.md
-    ├── ...
-    └── DeepDive_03_주제
+    ├── DeepDive_02_ObjectDetection
+    │   └── README.md
+    ├── DeepDive_03_Segmentation
+    │   └── README.md
+    ├── DeepDive_04_PoseEstimation
+    │   └── README.md
+    ├── DeepDive_05_Attention
+    │   └── README.md
+    ├── DeepDive_06_Transformer
+    │   └── README.md
+    ├── DeepDive_07_BERT
+    │   └── README.md
+    ├── DeepDive_08_KoChatGPT
+    │   └── README.md
+    └── DeepDive_09_GenerativeAI
         └── README.md
 ```
+
+> 폴더 구성은 AI리서처 20기 커리큘럼(시간표) 기준입니다.
