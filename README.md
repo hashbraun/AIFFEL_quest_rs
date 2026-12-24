@@ -20,26 +20,26 @@ AIFFEL_quest_rs
 │   │   └── README.md
 │   ├── MainQuest_03_DeepDive
 │   │   └── README.md
-│   ├── MainQuest_04_Pre365
+│   ├── MainQuest_04_MiniAIFFELthon
 │   │   └── README.md
-│   └── MainQuest_05_365Challenge
+│   └── MainQuest_05_AIFFELthon
 │       └── README.md
 ├── Exploration
-│   ├── Exploration_01_인물사진
+│   ├── Exploration_01_Portrait
 │   │   └── README.md
 │   ├── Exploration_02_ResNet
 │   │   └── README.md
 │   ├── Exploration_03_Augmentation
 │   │   └── README.md
-│   ├── Exploration_04_워드임베딩
+│   ├── Exploration_04_WordEmbedding
 │   │   └── README.md
-│   ├── Exploration_05_감성분석
+│   ├── Exploration_05_SentimentAnalysis
 │   │   └── README.md
-│   ├── Exploration_06_토크나이저
+│   ├── Exploration_06_Tokenizer
 │   │   └── README.md
-│   ├── Exploration_07_유방암
+│   ├── Exploration_07_Summarization
 │   │   └── README.md
-│   └── Exploration_08_주제
+│   └── Exploration_08_TBD
 │       └── README.md
 └── DeepDive
     ├── DeepDive_01_CAM
